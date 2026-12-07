@@ -194,4 +194,5 @@ ggplot(analyse_data, aes(x = lbm, y = drankscore)) +
        y = "Zware drinkers (%)",
        title = "Leefbaarheid en zwaar alcoholgebruik per buurt, 2024")
 ggsave("grafiek_leefbaarheid_drank.png", width = 8, height = 5)
+cor.test(analyse_data$lbm, analyse_data$drankscore)
 
